@@ -1,0 +1,199 @@
+{
+  "heading": "Select a topic",
+  "topics": [
+    {
+        "heading": "Tone, Point of View, and Author’s Purpose",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "What is the writer’s main intention in this passage?<br><i style='font-size:2.2rem'>Excessive screen time has become a growing concern among educators and psychologists. Studies suggest that prolonged exposure to digital devices can disrupt sleep patterns and reduce attention spans. Limiting daily usage and encouraging outdoor activities can significantly improve both physical and mental well-being.</i>",
+    "options": [
+      { "text": "To entertain readers with a story about technology use" },
+      { "text": "To explain how digital devices function" },
+      { "text": "To persuade readers to reduce screen time for better health" },
+      { "text": "To describe a personal experience with technology" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "What tone best describes this passage?<br><i style='font-size:2.2rem'>The laboratory results were documented with precision, noting even the smallest deviations. Each variable was accounted for, and conclusions were drawn only after repeated verification. The report avoids speculation and relies entirely on measurable data.</i>",
+    "options": [
+      { "text": "Emotional and dramatic" },
+      { "text": "Objective and methodical" },
+      { "text": "Humorous and light-hearted" },
+      { "text": "Frustrated and critical" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "What narrative perspective is used in this passage?<br><i style='font-size:2.2rem'>Lena hesitated before opening the letter, unsure of what it might contain. She had waited weeks for a response, and now that it had arrived, her confidence began to fade. She wondered if she was truly ready to face whatever news lay inside.</i>",
+    "options": [
+      { "text": "First-person" },
+      { "text": "Second-person" },
+      { "text": "Third-person limited" },
+      { "text": "Third-person omniscient" }
+    ],
+    "answer": 2
+  }
+]       
+      },
+      {
+        "heading": "Verbs (Part 1 and 2)",
+        "questions": [
+  {
+    "questionNo": 4,
+    "question": "Which sentence contains an intransitive verb?",
+    "options": [
+      { "text": "The scientist conducted an experiment." },
+      { "text": "The audience applauded loudly after the performance." },
+      { "text": "The mechanic fixed the engine quickly." },
+      { "text": "The teacher assigned homework to the class." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Which sentence correctly demonstrates a transitive verb?",
+    "options": [
+      { "text": "The children <u>laughed</u> during the play." },
+      { "text": "The wind <u>blew</u> all night fiercely." },
+      { "text": "The leaves <u>fell</u> from the tree." },
+      { "text": "The researcher <u>analysed</u> the data carefully." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "Which sentence correctly uses a helping verb with a main verb?",
+    "options": [
+      { "text": "The author writes novels in her free time." },
+      { "text": "The team plays exceptionally well under pressure." },
+      { "text": "The engineer has designed a new prototype." },
+      { "text": "The river flows through the valley." }
+    ],
+    "answer": 2
+  }
+]
+
+      },
+      {
+        "heading": "Adjectives (Part 1 and 2)",
+        "questions": [
+  {
+    "questionNo": 7,
+    "question": "Which option includes a possessive adjective (not a possessive pronoun)?",
+    "options": [
+      { "text": "The final report is <u>theirs</u> to review." },
+      { "text": "<u>Her</u> presentation impressed the panel." },
+      { "text": "The responsibility is <u>yours</u> to handle." },
+      { "text": "The credit for the discovery is <u>ours</u>." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which sentence correctly uses a demonstrative adjective to modify a noun?",
+    "options": [
+      { "text": "<u>This</u> is exactly what I expected." },
+      { "text": "<u>Those</u> were left behind after the event." },
+      { "text": "<u>These</u> documents require immediate attention." },
+      { "text": "<u>That</u> is completely unacceptable." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "In the sentence below, which word functions as a quantitative adjective?<br><i style='font-size:2.2rem'>Many students completed the assignment ahead of schedule.</i>",
+    "options": [
+      { "text": "students" },
+      { "text": "completed" },
+      { "text": "many" },
+      { "text": "ahead" }
+    ],
+    "answer": 2
+  }
+]
+       
+      },
+      {
+        "heading": "Subject and Predicate",
+        "questions": [
+  {
+    "questionNo": 10,
+    "question": "Read the sentence and identify the simple predicate:<br><i style='font-size:2.2rem'>During the competition, the skilled athlete performed exceptionally well under pressure.</i>",
+    "options": [
+      { "text": "Performed" },
+      { "text": "Performed exceptionally well" },
+      { "text": "The skilled athlete" },
+      { "text": "Under pressure" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Which sentence contains both a simple subject and a simple predicate (single-word subject and verb)?",
+    "options": [
+      { "text": "The old bridge collapsed during the heavy rainfall." },
+      { "text": "The captain and the crew responded quickly." },
+      { "text": "The audience applauded loudly." },
+      { "text": "The scientists studied and analysed the data carefully." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the complete predicate in the sentence below:<br><i style='font-size:2.2rem'>The experienced pilot navigated the aircraft through severe turbulence with remarkable skill.</i>",
+    "options": [
+      { "text": "Navigated the aircraft" },
+      { "text": "Navigated the aircraft through severe turbulence with remarkable skill" },
+      { "text": "The experienced pilot" },
+      { "text": "Through severe turbulence" }
+    ],
+    "answer": 1
+  }
+]
+          
+      },
+      {
+        "heading": "Phrases and Clauses",
+        "questions": [
+  {
+    "questionNo": 13,
+    "question": "Which sentence contains a non-restrictive adjective clause?",
+    "options": [
+      { "text": "The students who studied consistently performed well in the exam." },
+      { "text": "The car that he bought last week broke down suddenly." },
+      { "text": "My uncle, who is a renowned scientist, is visiting us today." },
+      { "text": "The book that you recommended is quite interesting." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "In the sentence below, identify the dependent clause:<br><i style='font-size:2.2rem'>While the audience waited patiently, the performers prepared backstage.</i>",
+    "options": [
+      { "text": "While the audience waited patiently" },
+      { "text": "the performers prepared backstage" },
+      { "text": "waited patiently" },
+      { "text": "the audience" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "What type of phrase is “with remarkable precision” in the sentence below?<br><i style='font-size:2.2rem'>The surgeon completed the operation with remarkable precision.</i>",
+    "options": [
+      { "text": "Noun phrase" },
+      { "text": "Adverbial phrase" },
+      { "text": "Adjectival phrase" },
+      { "text": "Appositive phrase" }
+    ],
+    "answer": 1
+  }
+]
+                 
+      }
+  ]
+}
